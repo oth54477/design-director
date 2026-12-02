@@ -11,7 +11,6 @@
 | emil | `emil-design-eng` | https://github.com/emilkowalski/skills |
 | web-design-guidelines | `web-design-guidelines` | https://github.com/vercel-labs/web-interface-guidelines |
 | taste | `design-taste-frontend` | https://github.com/Leonxlnx/taste-skill |
-| hallmark | `hallmark` | https://github.com/nutlope/hallmark |
 | huashu | `huashu-design` | https://github.com/alchaincyf/huashu-design |
 | open-design | `open-design` | https://github.com/nexu-io/open-design |
 | kami | `kami` | https://github.com/tw93/kami |
@@ -23,7 +22,6 @@
 - emil: CLI 없다. focus 가 가리키는 SKILL.md 하나만 읽는다. 관련 파일은 `animate`, `animation-performance`, `choreograph`, `improve-animations`, `review-animations`.
 - web-design-guidelines: 로컬 CLI 없다. 네트워크가 될 때 `https://raw.githubusercontent.com/vercel-labs/web-interface-guidelines/main/command.md` 를 가져와 `file:line` 으로 적는다.
 - taste: `scripts/start.mjs`, `consistency.mjs`, `shoot.mjs`, `perf.mjs`. shoot 과 consistency 는 브라우저가 필요하다.
-- hallmark: `node "<hallmark>/scripts/theme.mjs"`, `sloplint.mjs`. `--render` 는 브라우저가 필요하다. `install-hook.mjs` 와 `lint-hook.mjs` 는 실행하지 않는다.
 - huashu: `python3 "$HD/scripts/learn.py"`, `design_lint.py`, `verify.py`. 세 방향 전에는 구현하지 않는다. `SKIP_DESIGN_GATE` 를 넣지 않는다.
 - open-design: 앱 동반 문서다. 설치가 데몬을 켜지는 않는다. `od mcp install` 은 사용자가 OpenDesign CLI 를 확인한 뒤에만. `/usr/bin/od` 는 시스템 octal dump 다.
 - kami: `python3 "<kami>/scripts/build.py"`. `check-update.sh` 는 네트워크가 없으면 건너뛴다.

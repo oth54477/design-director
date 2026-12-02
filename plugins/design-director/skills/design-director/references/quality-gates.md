@@ -27,4 +27,4 @@ Render 를 하지 못했으면 Visual Hierarchy, Responsive Quality, Motion 은 
 
 브라우저 도구는 이 세션에서 실제로 붙은 것만 쓴다. Playwright, Chrome DevTools, Storybook, 프로젝트 테스트가 연결되지 않았으면 연결됐다고 쓰지 않는다.
 
-에이전트가 직접 화면을 열 때의 도구 순서는 전역 CLAUDE.md 를 따른다: `aside-browser` 스킬이 기본이다. claude-in-chrome·chrome-devtools·playwright MCP·ego-browser·gstack 은 사용자가 지정했거나 aside-browser 가 2~3회 연속 실패할 때만 쓰고, 바꿨다는 사실을 보고에 적는다. 하위 스킬 스크립트가 자체로 띄우는 브라우저(taste `shoot.mjs`, hallmark `--render`, huashu Playwright)는 이 순서와 별개이며 카탈로그·security 규칙을 따른다.
+에이전트가 직접 화면을 열 때의 도구 순서는 전역 CLAUDE.md 를 따른다: `aside-browser` 스킬이 기본이다. claude-in-chrome·chrome-devtools·playwright MCP·ego-browser·gstack 은 사용자가 지정했거나 aside-browser 가 2~3회 연속 실패할 때만 쓰고, 바꿨다는 사실을 보고에 적는다. 하위 스킬 스크립트가 자체로 띄우는 브라우저(taste `shoot.mjs`, huashu Playwright)는 이 순서와 별개이며 카탈로그·security 규칙을 따른다.

@@ -20,7 +20,7 @@ improve, new-product, landing, motion, explore, document, audit 중 하나. 사�
 
 - 기존 스타일을 유지하는지, 브랜드가 고정인지
 - 정보 밀도, 작업 효율, 새로움, 인터랙션, 접근성, 성능 예산
-- 마케팅 페이지의 brand_hint: theme (테마, 반 AI 패턴, Hallmark 지명) 또는 art (브랜드, 프리미엄, Taste 지명). 힌트가 없으면 art 쪽 기본값인 taste 다. 디자인 시스템이 있으면 이 힌트만으로 리드를 바꾸지 않는다.
+- 마케팅 페이지의 brand_hint: theme (테마, 반 AI 패턴) 또는 art (브랜드, 프리미엄, Taste 지명). 어느 쪽이든 리드는 taste 다. 디자인 시스템이 있으면 이 힌트만으로 리드를 바꾸지 않는다.
 
 ## Current State
 

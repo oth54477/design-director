@@ -20,14 +20,13 @@ BASE_INSTALLED = [
     "emil",
     "web-design-guidelines",
     "taste",
-    "hallmark",
     "huashu",
     "open-design",
     "kami",
 ]
 
-STYLE = ("taste", "hallmark", "huashu", "ui-ux-pro-max", "kami")
-CLI_SKILLS = {"impeccable", "ui-ux-pro-max", "taste", "hallmark", "huashu", "kami"}
+STYLE = ("taste", "huashu", "ui-ux-pro-max", "kami")
+CLI_SKILLS = {"impeccable", "ui-ux-pro-max", "taste", "huashu", "kami"}
 MOTION = {
     "single": "animate",
     "group": "choreograph",
@@ -143,14 +142,10 @@ def route(case: dict) -> dict:
             lead = styles[0]
         elif has_ds:
             lead = None
-        elif brand_hint == "theme":
-            lead = "hallmark"
         else:
             lead = "taste"
         if lead == "taste":
             add("taste", "taste:landing")
-        elif lead == "hallmark":
-            add("hallmark", "hallmark:new-page")
         elif lead == "huashu":
             add("huashu", "huashu:three-directions")
         elif lead:
@@ -169,7 +164,6 @@ def route(case: dict) -> dict:
             lead = styles[0]
             token = {
                 "taste": "taste:landing",
-                "hallmark": "hallmark:new-page",
                 "huashu": "huashu:three-directions",
                 "kami": "kami:build",
                 "ui-ux-pro-max": "ui-ux-pro-max:design-system-no-persist",

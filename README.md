@@ -1,6 +1,6 @@
 # design-director
 
-설치된 디자인 스킬 중에서 이번 작업에 필요한 것만 고르고, 그 스킬의 절차로 실행한 뒤 결과를 검증한다. Impeccable, Taste, Hallmark 같은 하위 스킬은 이 저장소에 들어 있지 않다. 받는 사람 컴퓨터에 있는 것만 쓰고, 없으면 저장소 링크만 알린다.
+설치된 디자인 스킬 중에서 이번 작업에 필요한 것만 고르고, 그 스킬의 절차로 실행한 뒤 결과를 검증한다. Impeccable, Taste, Huashu 같은 하위 스킬은 이 저장소에 들어 있지 않다. 받는 사람 컴퓨터에 있는 것만 쓰고, 없으면 저장소 링크만 알린다.
 
 스킬 본문은 [`plugins/design-director/skills/design-director/SKILL.md`](plugins/design-director/skills/design-director/SKILL.md)다.
 

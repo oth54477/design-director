@@ -19,7 +19,7 @@ user-invocable: true
 
 ## 고정 규칙
 
-- 스타일을 정하는 스킬은 한 번에 하나다. taste, hallmark, huashu, ui-ux-pro-max, kami 중 둘 이상을 같이 적용하지 않는다.
+- 스타일을 정하는 스킬은 한 번에 하나다. taste, huashu, ui-ux-pro-max, kami 중 둘 이상을 같이 적용하지 않는다.
 - 핵심 스킬은 1~2개, 필요하면 QA 스킬을 하나 더한다. 아홉 개를 모두 실행하지 않는다.
 - 이미 있는 디자인 시스템·토큰·컴포넌트가 외부 스킬의 취향보다 우선한다. 자세한 금지 항목은 `references/design-policies.md`.
 - 감사만 요청받으면 파일을 고치지 않는다.

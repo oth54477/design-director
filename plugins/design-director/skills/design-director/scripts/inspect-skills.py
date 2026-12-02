@@ -32,7 +32,6 @@ CANONICAL = [
     ),
     ("web-design-guidelines", ("web-design-guidelines",), "로컬 CLI 없음. 네트워크가 될 때만 guidelines URL 을 가져온다."),
     ("taste", ("design-taste-frontend",), "정식 디렉터리 이름은 design-taste-frontend. 복사본은 하나만 읽는다."),
-    ("hallmark", ("hallmark",), "기존 화면에는 사용자가 Hallmark 를 지명할 때만 쓴다."),
     ("huashu", ("huashu-design",), "새 방향은 세 안을 먼저 보여주고 고른 뒤 구현한다."),
     ("open-design", ("open-design",), "앱 동반 스킬. macOS /usr/bin/od 는 OpenDesign 이 아니다."),
     ("kami", ("kami",), "PDF, PPT, 문서. 제품 UI 수정에 쓰지 않는다."),

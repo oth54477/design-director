@@ -2,9 +2,9 @@
 
 결정 순서는 `scripts/validate-routing.py` 와 같다. 케이스와 스크립트가 이 문서와 어긋나면 스크립트와 `tests/routing-cases.json` 을 고치고 이 표도 같이 고친다.
 
-설치 집합의 이름: `impeccable`, `ui-ux-pro-max`, `emil`, `web-design-guidelines`, `taste`, `hallmark`, `huashu`, `open-design`, `kami`. `emil` 은 animate, choreograph, animation-performance, improve-animations, review-animations, emil-design-eng 를 묶은 표식이다. `animate-expo` 는 별도다.
+설치 집합의 이름: `impeccable`, `ui-ux-pro-max`, `emil`, `web-design-guidelines`, `taste`, `huashu`, `open-design`, `kami`. `emil` 은 animate, choreograph, animation-performance, improve-animations, review-animations, emil-design-eng 를 묶은 표식이다. `animate-expo` 는 별도다.
 
-스타일 리드: taste, hallmark, huashu, ui-ux-pro-max, kami. 이 집합에서 둘 이상을 고르면 실패다.
+스타일 리드: taste, huashu, ui-ux-pro-max, kami. 이 집합에서 둘 이상을 고르면 실패다.
 
 ## 순서
 
@@ -13,9 +13,9 @@
 3. `motion` — 하나만 고른다. single 은 animate, group 은 choreograph, jank 는 animation-performance. Expo 이고 animate-expo 가 있으면 그것을 쓰고, 없으면 animate 로 남기며 animate-expo 가 없다고 적는다. impeccable 을 자동으로 붙이지 않는다.
 4. 스타일 스킬을 둘 이상 지명하면 아무것도 고르지 않고 질문한다. 코드를 고치지 않는다.
 5. `explore` — 지명이 있으면 그 하나, 없으면 huashu. 작업 공간 연동을 요청했을 때만 open-design 을 더한다.
-6. `landing` — 지명이 있으면 그것. 디자인 시스템이 있고 지명이 없으면 taste 와 hallmark 를 쓰지 않는다. 새 페이지이고 theme 힌트면 hallmark, art 힌트이거나 힌트가 없으면 taste. 그다음 impeccable polish, web-design-guidelines.
+6. `landing` — 지명이 있으면 그것. 디자인 시스템이 있고 지명이 없으면 taste 를 쓰지 않는다. 새 페이지면 힌트와 관계없이 taste. 그다음 impeccable polish, web-design-guidelines.
 7. `new-product` — 디자인 시스템이 없을 때만 ui-ux-pro-max. 있으면 그것을 빼 impeccable shape 와 guidelines 만 쓴다.
-8. `improve` — 지명한 스타일 스킬이 하나면 그것을 앞에 둔다. 없으면 impeccable polish 와 guidelines. 모션이 필요할 때만 emil 스킬 하나를 더한다. 지명이 없으면 ui-ux-pro-max, taste, hallmark, huashu, kami 를 쓰지 않는다.
+8. `improve` — 지명한 스타일 스킬이 하나면 그것을 앞에 둔다. 없으면 impeccable polish 와 guidelines. 모션이 필요할 때만 emil 스킬 하나를 더한다. 지명이 없으면 ui-ux-pro-max, taste, huashu, kami 를 쓰지 않는다.
 
 없는 스킬은 selected 에서 빼고 missing 에 넣는다. 자동 설치하지 않는다. selected 가 비면 파일을 만들지 않는다.
 
@@ -55,7 +55,7 @@ Route 결과에 두 값이 더 붙는다. 형식과 승인 절차는 `workflows.
 | saas-dashboard-improve | impeccable, web-design-guidelines | 함 | browser |
 | new-react-no-design-system | ui-ux-pro-max, impeccable, web-design-guidelines | 함 | browser |
 | brand-landing | taste, impeccable, web-design-guidelines | 함 | browser |
-| themed-new-page | hallmark, impeccable, web-design-guidelines | 함 | browser |
+| themed-new-page | taste, impeccable, web-design-guidelines | 함 | browser |
 | modal-motion-only | animate | 함 | browser. CLI 없음 |
 | enterprise-keep-design-system | impeccable, web-design-guidelines | 함 | browser |
 | ppt-report | kami | 함 | artifact |
@@ -69,7 +69,6 @@ Route 결과에 두 값이 더 붙는다. 형식과 승인 절차는 `workflows.
 | landing-keeps-existing-system | impeccable, web-design-guidelines | 함 | browser |
 | new-product-keeps-existing-system | impeccable, web-design-guidelines | 함 | browser |
 | improve-with-motion | impeccable, web-design-guidelines, animate | 함 | browser |
-| named-hallmark-on-existing-app | hallmark, impeccable, web-design-guidelines | 함 | browser |
 | motion-group | choreograph | 함 | browser |
 | motion-jank | animation-performance | 함 | browser |
 | audit-includes-motion-review | guidelines, impeccable audit, review-animations | 안 함 | browser |
@@ -88,7 +87,7 @@ focus 문자열은 테스트 expect 와 같다. 그 하위 문서만 연다.
 - impeccable:shape — 새 표면을 코드 전에 잡는다.
 - impeccable:audit — `reference/audit.md`. 수정 없음.
 - ui-ux-pro-max:design-system-no-persist — `--design-system` 만. `--persist` 와 `--force` 는 사용자가 파일로 남기라고 할 때만.
-- taste:landing, hallmark:new-page — 그 스킬이 스타일을 정한다. impeccable 은 그 결정을 다른 스타일로 바꾸지 않는다.
+- taste:landing — 그 스킬이 스타일을 정한다. impeccable 은 그 결정을 다른 스타일로 바꾸지 않는다.
 - huashu:three-directions — 세 방향을 보여주고 고르기 전에는 구현하지 않는다.
 - kami:build — 문서 스크립트만.
 - animate:implement, choreograph:implement, animation-performance:diagnose, review-animations:review — 해당 SKILL.md 만.

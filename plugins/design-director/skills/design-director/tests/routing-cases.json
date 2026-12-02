@@ -87,13 +87,13 @@
     "installed": "all",
     "expect": {
       "selected": [
-        "hallmark",
+        "taste",
         "impeccable",
         "web-design-guidelines"
       ],
       "missing": [],
       "focus": [
-        "hallmark:new-page",
+        "taste:landing",
         "impeccable:polish",
         "web-design-guidelines:fetch"
       ],
@@ -233,7 +233,7 @@
     "task": "landing",
     "named": [
       "taste",
-      "hallmark"
+      "huashu"
     ],
     "installed": "all",
     "expect": {
@@ -417,34 +417,6 @@
         "impeccable:polish",
         "web-design-guidelines:fetch",
         "animate:implement"
-      ],
-      "needs_decision": false,
-      "code_edits": true,
-      "verify_mode": "browser",
-      "cli_execute": true,
-      "fetch_guidelines": true,
-      "allow_external_model": false,
-      "plan_approval": true,
-      "mockup": "image"
-    }
-  },
-  {
-    "id": "named-hallmark-on-existing-app",
-    "task": "improve",
-    "has_design_system": true,
-    "named": "hallmark",
-    "installed": "all",
-    "expect": {
-      "selected": [
-        "hallmark",
-        "impeccable",
-        "web-design-guidelines"
-      ],
-      "missing": [],
-      "focus": [
-        "hallmark:new-page",
-        "impeccable:polish",
-        "web-design-guidelines:fetch"
       ],
       "needs_decision": false,
       "code_edits": true,

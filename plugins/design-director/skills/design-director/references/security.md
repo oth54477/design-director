@@ -6,7 +6,7 @@
 
 - 권한 검사를 우회하는 플래그. `--dangerously-bypass-approvals-and-sandbox`, `--dangerously-skip-permissions` 를 붙이지 않는다.
 - 전역 패키지 설치. `npm install -g`, `npx playwright install`, 엔진 다운로드를 사용자가 승인하기 전에 하지 않는다. impeccable 런처는 엔진을 받을 수 있으므로, context 실행 전에 그 사실을 말한다.
-- 승인 없는 외부·유료 모델. Hallmark 의 이미지 API, Huashu 의 음성·영상, OpenDesign 의 모델 호출이 여기 해당한다.
+- 승인 없는 외부·유료 모델. Huashu 의 음성·영상, OpenDesign 의 모델 호출이 여기 해당한다.
 - 비밀, 토큰, 저장소 밖 사용자 데이터를 쿼리나 프롬프트에 넣기
 - 프로덕션 페이지에 편집용 스크립트를 주입
 - 사용자 데이터 디렉터리의 대량 수정
@@ -18,7 +18,6 @@ impeccable 의 `live`, `generate`, `scripts/live-browser.js` 는 기본 경로�
 실행하지 않는 설치형 훅:
 
 - impeccable `hooks`
-- hallmark `scripts/install-hook.mjs`, `scripts/lint-hook.mjs`
 - huashu `scripts/design-gate-hook.sh`
 - `SKIP_DESIGN_GATE=1`
 
